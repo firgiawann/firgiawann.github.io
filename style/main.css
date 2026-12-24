@@ -1927,12 +1927,10 @@ textarea:disabled {
   background-color: var(--emerald-800);
 }
 
-/* Perbaikan header mobile 24 Des 2026: brand dan 4 pill tidak muat di layar HP */
+/* Header mobile 24 Des 2026: brand tampil penuh, pill Beranda/Canva/Kuota disimpan di sidebar */
 @media (max-width: 639px) {
-  .header-container { padding: 8px 10px; gap: 8px; }
-  .brand-link { flex-shrink: 0; }
-  .brand-link > div { display: none; }
-  .mobile-top-actions { gap: 6px; margin-left: auto; }
-  .m-top-link, .sidebar-toggle-btn { padding: 8px 10px; font-size: 0.74rem; }
-  .m-top-link.home-pill { display: none; }
+  .header-container { padding: 8px 12px; gap: 8px; }
+  .brand-link { flex: 1 1 auto; min-width: 0; }
+  .mobile-top-actions { margin-left: auto; }
+  .mobile-top-actions .m-top-link { display: none; }
 }
